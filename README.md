@@ -104,7 +104,7 @@
 | [Immersive Vehicles](https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator) | 24.0.0 ou plus |
 | [La Papeterie - Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | 1.1.0 ou plus |
 | Un pack de véhicules pour Immersive Vehicles | au choix |
-| [Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) *(optionnel)* | 1.4.0, pour l'appli « Amendes » |
+| [MinePhone](https://github.com/La-Papeterie/LaPapeterie-MinePhone) *(optionnel)* | 1.4.0, pour l'appli « Amendes » |
 
 Placer les trois jars dans le dossier `mods/` **du serveur et des clients**. Les blocs sont dans l'onglet créatif **« La Papeterie - Véhicules »**.
 
