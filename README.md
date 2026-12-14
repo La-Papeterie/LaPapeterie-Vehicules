@@ -38,7 +38,7 @@
   - **par carte** : carte et code vérifiés avant de servir, montant réel débité à la fin ;
   - **en espèces** : l'estimation est réglée d'avance et la monnaie est rendue à la fin.
 - **Vidange** du réservoir quand il contient un autre carburant (par exemple de la lave).
-- **Entreprise MineBusiness** : dans les réglages du totem, choisissez une de vos entreprises (appli MineBusiness de MinePhone) ; les ventes de la station vont sur le compte de l'entreprise et apparaissent dans son onglet « Ventes ». Seul le gérant qui a relié la station (ou un admin) peut changer ses prix.
+- **Entreprise MineBusiness** : dans les réglages du totem, choisissez une de vos entreprises (appli MineBusiness de Multimédia and More) ; les ventes de la station vont sur le compte de l'entreprise et apparaissent dans son onglet « Ventes ». Seul le gérant qui a relié la station (ou un admin) peut changer ses prix.
 - **Écran de paiement à bulles** : une bulle par carburant compatible avec le véhicule ; en bas de la pompe, un pistolet de couleur par carburant (E85, E10, 98, B7, électrique).
 - **Espace gérant** (accroupi + clic droit sur une pompe, ou clic droit sur son totem) : prix de la station, **nom de la station** (totem) et **chiffre d'affaires**. Chaque vente est **créditée sur le compte du gérant**.
 
@@ -71,7 +71,7 @@
   - **désigner le conducteur** : la désignation est **vérifiée**, elle n'est acceptée que si le joueur désigné était vraiment au volant. L'avis lui est alors transmis.
 - **Délais** (configurables, en heures réelles) : 7 jours pour payer ou désigner, puis l'amende est **majorée**, puis **prélevée automatiquement** 7 jours plus tard (le compte peut devenir négatif).
 - **Police et admins** : liste des impayés avec leur ancienneté et leur échéance, détail avec le conducteur réel, attribution des avis « à identifier ». Les admins peuvent **ajouter du délai** ou **annuler** un avis.
-- **Avec MinePhone** : l'appli **« Amendes »** est fournie par MinePhone lui-même, qui s'appuie sur l'API [`AmendesClientApi`](src/main/java/fr/lapapeterie/vehicules/api/AmendesClientApi.java) de cet addon (notifications à chaque nouvel avis). **Sans MinePhone** : la même interface s'ouvre avec la commande `/amendes`.
+- **Avec Multimédia and More** : l'appli **« Amendes »** est fournie par Multimédia and More lui-même, qui s'appuie sur l'API [`AmendesClientApi`](src/main/java/fr/lapapeterie/vehicules/api/AmendesClientApi.java) de cet addon (notifications à chaque nouvel avis). **Sans Multimédia and More** : la même interface s'ouvre avec la commande `/amendes`.
 
 ### 🪪 Carte grise (certificat d'immatriculation)
 - **Borne de la préfecture** : elle liste les véhicules garés à proximité.
@@ -83,7 +83,7 @@
 - **Duplicata** en cas de perte, **cession** du véhicule à un autre joueur (nouvelle carte grise remise à l'acheteur).
 - Anti-vol : pour immatriculer un véhicule, il faut **l'avoir conduit** (ou être admin).
 - Paiement par **carte bancaire avec code** des frais (immatriculation, duplicata, cession).
-- **Date commune** : amendes, carte grise et fichier des immatriculations affichent la date du calendrier du monde de MinePhone (jour/mois/année du monde, heure du jeu) ; sans MinePhone, la date réelle.
+- **Date commune** : amendes, carte grise et fichier des immatriculations affichent la date du calendrier du monde de Multimédia and More (jour/mois/année du monde, heure du jeu) ; sans Multimédia and More, la date réelle.
 - `/immat <plaque>` permet aux forces de l'ordre (admins) de consulter le **fichier des immatriculations**.
 
 ### 🚦 Régulateur et limiteur de vitesse
@@ -92,8 +92,8 @@
 - Consigne réglable par pas de **5 km/h** (`Page haut` / `Page bas`), de 10 à 250 km/h.
 - **Compteur supplémentaire** en bas à droite : mode, consigne, vitesse et barre avec repère de consigne.
 
-### 📻 Autoradio Bluetooth (MinePhone)
-- Avec MinePhone, chaque véhicule doté d'une radio apparaît dans *Réglages → Bluetooth* sous le nom « Autoradio · <modèle> » (à 10 blocs).
+### 📻 Autoradio Bluetooth (Multimédia and More)
+- Avec Multimédia and More, chaque véhicule doté d'une radio apparaît dans *Réglages → Bluetooth* sous le nom « Autoradio · <modèle> » (à 10 blocs).
 - La musique du téléphone sort de l'autoradio et suit le véhicule ; le volume est celui de la radio MTS. Rallumer la radio MTS coupe la connexion.
 
 ## 📦 Installation
@@ -102,9 +102,9 @@
 |---|---|
 | Minecraft Forge | 1.20.1 (47.x) |
 | [Immersive Vehicles](https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator) | 24.0.0 ou plus |
-| [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie) | 1.1.0 ou plus |
+| [La Papeterie - Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | 1.1.0 ou plus |
 | Un pack de véhicules pour Immersive Vehicles | au choix |
-| [MinePhone](https://github.com/Bready214/LaPapeterie-MinePhone) *(optionnel)* | 1.4.0, pour l'appli « Amendes » |
+| [Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) *(optionnel)* | 1.4.0, pour l'appli « Amendes » |
 
 Placer les trois jars dans le dossier `mods/` **du serveur et des clients**. Les blocs sont dans l'onglet créatif **« La Papeterie - Véhicules »**.
 
@@ -151,7 +151,7 @@ Placer les trois jars dans le dossier `mods/` **du serveur et des clients**. Les
 | `/amendes police ajouter <joueur>` / `retirer <joueur>` | 2 | Gère les policiers (les opérateurs ont déjà tous les droits). |
 | `/amendes police liste` | 2 | Liste des policiers. |
 
-> **Avec MinePhone installé**, les commandes joueurs (`/amendes`, `/mescartesgrises`) sont désactivées : tout passe par l'appli du téléphone. Seules les commandes administrateur (permission 2) restent disponibles.
+> **Avec Multimédia and More installé**, les commandes joueurs (`/amendes`, `/mescartesgrises`) sont désactivées : tout passe par l'appli du téléphone. Seules les commandes administrateur (permission 2) restent disponibles.
 
 Les commandes bancaires (`/solde`, `/virement`, `/eco ...`) sont fournies par *La Papeterie - Économie*.
 
@@ -191,7 +191,7 @@ Les cartes grises sont sauvegardées dans `<monde>/data/lapapeterie_immatriculat
 
 > **Réaliste** : toutes les textures sont redessinées de zéro en 512 px (formes, matières et relief dessinés, rien n'est repris des anciennes textures), dans `lapapeterie_quality/realistic/`.
 
-Les textures sont en **64x64 par défaut** (qualité Moyenne). Avec [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite), chaque joueur choisit la qualité de ce mod : très basse (16x16), basse (32x32), moyenne (64x64), haute (128x128), très haute (256x256) ou ultra (512x512).
+Les textures sont en **64x64 par défaut** (qualité Moyenne). Avec [La Papeterie - Qualité](https://github.com/La-Papeterie/LaPapeterie-Qualite), chaque joueur choisit la qualité de ce mod : très basse (16x16), basse (32x32), moyenne (64x64), haute (128x128), très haute (256x256) ou ultra (512x512).
 Les textures d'origine sont gardées dans `src/main/resources/lapapeterie_quality/very_low/` (16x16) et `low/` (32x32) ; une texture faite à la main pour un niveau se range dans `lapapeterie_quality/<niveau>/assets/...`. Les autres niveaux sont générés par La Papeterie - Qualité.
 Pour repasser une texture ajoutée en 64x64 : `java tools/Upscale64.java .` (l'original est sauvegardé automatiquement dans le bon niveau).
 
@@ -201,12 +201,12 @@ Prérequis : un JDK 17 ou plus récent (Gradle télécharge automatiquement un J
 
 ```bash
 # 1. Publier l'économie en local (une seule fois, et à chaque mise à jour de l'économie)
-git clone https://github.com/Yahiito/LaPapeterie-Economie
+git clone https://github.com/La-Papeterie/LaPapeterie-Economie
 cd LaPapeterie-Economie && ./gradlew publishToMavenLocal && cd ..
 # (compile contre Économie 1.4.1 : voir economie_version dans gradle.properties)
 
 # 2. Compiler l'addon
-git clone https://github.com/Yahiito/LaPapeterie-Vehicules
+git clone https://github.com/La-Papeterie/LaPapeterie-Vehicules
 cd LaPapeterie-Vehicules && ./gradlew build
 # → build/libs/lapapeterie_vehicules-1.0.0.jar
 ```
@@ -225,22 +225,21 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 |---|---|---|
 | [La Papeterie - ArchitectureCraft](https://github.com/Bready214/LaPapeterie-ArchitectureCraft) | Bready | Portage 1.20.1 d'ArchitectureCraft : toits, colonnes, arches, fenêtres, escaliers… |
 | [La Papeterie - Casino](https://github.com/Bready214/LaPapeterie-Casino) | Bready | Jetons de casino et caisse de change pour MineVegas Casino. |
-| [La Papeterie - CinemaTV](https://github.com/Bready214/LaPapeterie-CinemaTV) | Bready | Écrans de cinéma et télévisions avec un OS intégré et un navigateur web. |
+| [La Papeterie - Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | Bready | Téléphones, ordinateurs, télévisions et écrans de cinéma avec un vrai navigateur (ex-Multimédia and More et Multimédia and More). |
 | [La Papeterie - ColonyLife](https://github.com/Bready214/LaPapeterie-ColonyLife) | Bready | Citoyens MineColonies vivants : discussions par IA, mémoire, affinité. |
 | [La Papeterie - EarthHudFix](https://github.com/Bready214/LaPapeterie-EarthHudFix) | Bready | Masque les lignes de debug d'Earth Platform quand l'écran F3 est fermé. |
-| [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
+| [La Papeterie - Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
 | [La Papeterie - Electricity](https://github.com/Bready214/LaPapeterie-Electricity) | Bready | Électricité réaliste : volts, ampères, câbles, générateurs, batteries et machines. |
-| [La Papeterie - EssentialsX](https://github.com/Yahiito/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
+| [La Papeterie - EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
 | [La Papeterie - FlenixRoads](https://github.com/Bready214/LaPapeterie-FlenixRoads) | Bready | Portage 1.20.1 de FlenixRoads : routes à hauteur variable, peintures au sol, trottoirs. |
 | [La Papeterie - MalisisDoors](https://github.com/Bready214/LaPapeterie-MalisisDoors) | Bready | Portage 1.20.1 de MalisisDoors : portes animées et coulissantes, rideaux, digicode… |
-| [La Papeterie - MinePhone](https://github.com/Bready214/LaPapeterie-MinePhone) | Bready | Téléphones fonctionnels : carte SIM, appels, messages, photos, store d'applications, MineChats. |
-| [La Papeterie - MTR](https://github.com/Yahiito/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
-| [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
+| [La Papeterie - MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
+| [La Papeterie - NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
-| [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
-| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
-| [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
-| [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
+| [La Papeterie - Qualité](https://github.com/La-Papeterie/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
+| [La Papeterie - Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
+| [La Papeterie - Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
+| [La Papeterie - WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
 ## 📄 Crédits et licence
 
