@@ -22,6 +22,9 @@ public final class ModItems {
     public static final Supplier<Item> POMPE = register("pompe_a_essence", new BlockItem(ModBlocks.POMPE.get(), new Item.Properties()));
     public static final Supplier<Item> TOTEM = register("totem_prix", new BlockItem(ModBlocks.TOTEM.get(), new Item.Properties()));
     public static final Supplier<Item> RADAR = register("radar_fixe", new BlockItem(ModBlocks.RADAR.get(), new Item.Properties()));
+    public static final Supplier<Item> RADAR_TOURELLE = register("radar_tourelle", new BlockItem(ModBlocks.RADAR_TOURELLE.get(), new Item.Properties()));
+    public static final Supplier<Item> RADAR_DOUBLE = register("radar_double", new BlockItem(ModBlocks.RADAR_DOUBLE.get(), new Item.Properties()));
+    public static final Supplier<Item> RADAR_PEDAGO = register("radar_pedagogique", new BlockItem(ModBlocks.RADAR_PEDAGO.get(), new Item.Properties()));
     public static final Supplier<Item> PREFECTURE = register("borne_prefecture", new BlockItem(ModBlocks.PREFECTURE.get(), new Item.Properties()));
     public static final Supplier<Item> OUTIL_LIAISON = register("outil_liaison", new StationLinkerItem(new Item.Properties().stacksTo(1)));
     public static final Supplier<Item> CARTE_GRISE = register("carte_grise", new CarteGriseItem(new Item.Properties().stacksTo(1)));

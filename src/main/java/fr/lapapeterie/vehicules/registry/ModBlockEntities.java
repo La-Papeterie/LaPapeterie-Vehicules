@@ -1,6 +1,7 @@
 package fr.lapapeterie.vehicules.registry;
 
 import fr.lapapeterie.vehicules.LaPapeterieVehicules;
+import fr.lapapeterie.vehicules.block.PedagoRadarBlockEntity;
 import fr.lapapeterie.vehicules.block.PompeBlockEntity;
 import fr.lapapeterie.vehicules.block.PriceBoardBlockEntity;
 import fr.lapapeterie.vehicules.block.RadarBlockEntity;
@@ -23,7 +24,10 @@ public final class ModBlockEntities {
 
     @SuppressWarnings("DataFlowIssue")
     public static final RegistryObject<BlockEntityType<RadarBlockEntity>> RADAR = BLOCK_ENTITIES.register("radar_fixe",
-            () -> BlockEntityType.Builder.of(RadarBlockEntity::new, ModBlocks.RADAR.get()).build(null));
+            () -> BlockEntityType.Builder.of(RadarBlockEntity::new, 
+                    ModBlocks.RADAR.get(), ModBlocks.RADAR_TOURELLE.get(), ModBlocks.RADAR_DOUBLE.get()).build(null));
+    public static final RegistryObject<BlockEntityType<PedagoRadarBlockEntity>> PEDAGO = BLOCK_ENTITIES.register("radar_pedagogique",
+            () -> BlockEntityType.Builder.of(PedagoRadarBlockEntity::new, ModBlocks.RADAR_PEDAGO.get()).build(null));
 
     private ModBlockEntities() {}
 }

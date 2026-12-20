@@ -23,6 +23,7 @@ public final class ClientEvents implements ClientModInitializer {
                 fr.lapapeterie.vehicules.registry.ModBlocks.RADAR.get(), fr.lapapeterie.vehicules.registry.ModBlocks.PREFECTURE.get());
         BlockEntityRenderers.register(ModBlockEntities.POMPE.get(), PompeRenderer::new);
         BlockEntityRenderers.register(ModBlockEntities.TOTEM.get(), PriceBoardRenderer::new);
+        BlockEntityRenderers.register(ModBlockEntities.PEDAGO.get(), fr.lapapeterie.vehicules.client.render.PedagoRenderer::new);
 
         RegisterGuiOverlaysEvent overlays = new RegisterGuiOverlaysEvent();
         FlashOverlay.ModEvents.registerOverlays(overlays);

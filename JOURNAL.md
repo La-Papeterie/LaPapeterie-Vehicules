@@ -2,6 +2,12 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 20/12/2026 - 1.8.0 - Yahiito
+
+- Nouveaux blocs : radar_tourelle, radar_double (2 blocs de haut, même fonctionnement que radar_fixe) et radar_pedagogique (affiche la vitesse, pas d'amende).
+- radar_fixe : cadre hachuré jaune et noir.
+- Non testé en jeu (pose des radars de 2 blocs et affichage pédagogique en particulier).
+
 ## 20/12/2026 - 1.7.1 - Yahiito
 
 - Pompe : montant et litres bien allumés aussi au repos.

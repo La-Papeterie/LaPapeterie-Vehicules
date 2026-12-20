@@ -26,6 +26,7 @@ public final class ClientEvents {
         public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
             event.registerBlockEntityRenderer(ModBlockEntities.POMPE.get(), PompeRenderer::new);
             event.registerBlockEntityRenderer(ModBlockEntities.TOTEM.get(), PriceBoardRenderer::new);
+            event.registerBlockEntityRenderer(ModBlockEntities.PEDAGO.get(), fr.lapapeterie.vehicules.client.render.PedagoRenderer::new);
         }
 
         @SubscribeEvent

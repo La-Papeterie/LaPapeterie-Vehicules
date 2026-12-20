@@ -19,6 +19,12 @@ public final class ModItems {
             () -> new BlockItem(ModBlocks.TOTEM.get(), new Item.Properties()));
     public static final RegistryObject<Item> RADAR = ITEMS.register("radar_fixe",
             () -> new BlockItem(ModBlocks.RADAR.get(), new Item.Properties()));
+    public static final RegistryObject<Item> RADAR_TOURELLE = ITEMS.register("radar_tourelle",
+            () -> new BlockItem(ModBlocks.RADAR_TOURELLE.get(), new Item.Properties()));
+    public static final RegistryObject<Item> RADAR_DOUBLE = ITEMS.register("radar_double",
+            () -> new BlockItem(ModBlocks.RADAR_DOUBLE.get(), new Item.Properties()));
+    public static final RegistryObject<Item> RADAR_PEDAGO = ITEMS.register("radar_pedagogique",
+            () -> new BlockItem(ModBlocks.RADAR_PEDAGO.get(), new Item.Properties()));
     public static final RegistryObject<Item> PREFECTURE = ITEMS.register("borne_prefecture",
             () -> new BlockItem(ModBlocks.PREFECTURE.get(), new Item.Properties()));
     public static final RegistryObject<Item> OUTIL_LIAISON = ITEMS.register("outil_liaison",

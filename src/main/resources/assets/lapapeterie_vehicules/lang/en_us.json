@@ -1,6 +1,9 @@
 {
   "itemGroup.lapapeterie_vehicules": "La Papeterie - Vehicles",
   "block.lapapeterie_vehicules.pompe_a_essence": "Fuel Pump",
+  "block.lapapeterie_vehicules.radar_tourelle": "Turret Speed Camera",
+  "block.lapapeterie_vehicules.radar_double": "Twin-box Speed Camera",
+  "block.lapapeterie_vehicules.radar_pedagogique": "Speed Display Sign",
   "block.lapapeterie_vehicules.radar_fixe": "Speed Camera",
   "block.lapapeterie_vehicules.borne_prefecture": "Vehicle Registration Kiosk",
   "block.lapapeterie_vehicules.totem_prix": "Fuel Price Sign",

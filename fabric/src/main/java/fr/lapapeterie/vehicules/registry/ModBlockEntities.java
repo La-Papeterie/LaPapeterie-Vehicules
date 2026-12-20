@@ -1,6 +1,7 @@
 package fr.lapapeterie.vehicules.registry;
 
 import fr.lapapeterie.vehicules.LaPapeterieVehicules;
+import fr.lapapeterie.vehicules.block.PedagoRadarBlockEntity;
 import fr.lapapeterie.vehicules.block.PompeBlockEntity;
 import fr.lapapeterie.vehicules.block.PriceBoardBlockEntity;
 import fr.lapapeterie.vehicules.block.RadarBlockEntity;
@@ -21,7 +22,11 @@ public final class ModBlockEntities {
             BlockEntityType.Builder.of(PriceBoardBlockEntity::new, ModBlocks.TOTEM.get()).build(null));
     @SuppressWarnings("DataFlowIssue")
     public static final Supplier<BlockEntityType<RadarBlockEntity>> RADAR = register("radar_fixe",
-            BlockEntityType.Builder.of(RadarBlockEntity::new, ModBlocks.RADAR.get()).build(null));
+            BlockEntityType.Builder.of(RadarBlockEntity::new, 
+                    ModBlocks.RADAR.get(), ModBlocks.RADAR_TOURELLE.get(), ModBlocks.RADAR_DOUBLE.get()).build(null));
+    @SuppressWarnings("DataFlowIssue")
+    public static final Supplier<BlockEntityType<PedagoRadarBlockEntity>> PEDAGO = register("radar_pedagogique",
+            BlockEntityType.Builder.of(PedagoRadarBlockEntity::new, ModBlocks.RADAR_PEDAGO.get()).build(null));
 
     private static <T extends net.minecraft.world.level.block.entity.BlockEntity> Supplier<BlockEntityType<T>> register(String id, BlockEntityType<T> type) {
         BlockEntityType<T> registered = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, new ResourceLocation(LaPapeterieVehicules.MODID, id), type);
