@@ -11,7 +11,6 @@ public final class PumpArt {
     private static final int STEEL = 0xFFAEB4BA;
     private static final int PANEL = 0xFFE9E4DA;
     private static final int LED = 0xFFB52E;
-    private static final int LED_DIM = 0x8A6A2A;
     private static final String[] NOZZLE_NAMES = {"B7", "E10", "E5", "E85", "ÉLEC"};
     private static final String[] NOZZLE_SUB = {"Gazole", "SP95", "SP98", "Éthanol", "kWh"};
     private static final int[] NOZZLE_COLORS = {0xFFE8B21E, 0xFF2E9E3F, 0xFF176B2A, 0xFF1F6FD0, 0xFF19A7C9};
@@ -45,7 +44,7 @@ public final class PumpArt {
         c.frame(-0.35F, 1.27F, 0.10F, 1.81F, z + 0.001F, 0.018F, STEEL);
         c.rect(-0.325F, 1.295F, 0.075F, 1.785F, z + 0.002F, SCREEN, false);
         c.box(-0.36F, 1.805F, z, 0.11F, 1.825F, z + 0.05F, Canvas.shade(s.color(), 0.8F));
-        int value = s.dispensing() ? LED : LED_DIM;
+        int value = LED;
         c.text("MONTANT", -0.30F, 1.755F, tz, 0.042F, 0xA0A0A0, 0);
         c.text(s.amount(), 0.055F, 1.69F, tz, c.fit(s.amount(), 0.35F, 0.09F), value, 2);
         c.rect(-0.31F, 1.56F, 0.06F, 1.564F, tz, 0xFF2A3035, true);

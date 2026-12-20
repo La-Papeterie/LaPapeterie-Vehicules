@@ -2,6 +2,11 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 20/12/2026 - 1.7.1 - Yahiito
+
+- Pompe : montant et litres bien allumés aussi au repos.
+- Non testé en jeu.
+
 ## 20/12/2026 - 1.7.0 - Yahiito
 
 - Pompe entièrement dessinée par le code, teintée à la couleur du totem (rouge sans totem) ; pistolets B7, E10, E5, E85 et prise électrique ; lecteur de carte à droite du prix.
