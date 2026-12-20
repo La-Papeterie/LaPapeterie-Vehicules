@@ -2,6 +2,14 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 20/12/2026 - 1.7.0 - Yahiito
+
+- Pompe entièrement dessinée par le code, teintée à la couleur du totem (rouge sans totem) ; pistolets B7, E10, E5, E85 et prise électrique ; lecteur de carte à droite du prix.
+- Aucun carburant ni prix modifié : le pistolet E5 sert le SP98.
+- Radar : modèle radar_fixe_cabine (textures radar_gris, sombre, vitre, flash, pied).
+- Non testé en jeu (aperçu hors jeu seulement).
+- Packs : les anciens modèles pompe_a_essence et radar_fixe ne sont plus affichés sur le bloc posé.
+
 ## 20/12/2026 - 1.6.0 - Yahiito
 
 - Totem et façade de pompe redessinés en détail (TotemArt, PumpArt, Canvas) ; corrige la 5e ligne de prix de la pompe cachée par les pistolets.

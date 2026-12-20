@@ -35,6 +35,13 @@ public class PompeBlock extends FacingEntityBlock implements Multiblock.Master {
         super(properties);
     }
 
+    /** La pompe entière est dessinée par le code (couleur de la station). */
+    @Override
+    @SuppressWarnings("deprecation")
+    public net.minecraft.world.level.block.RenderShape getRenderShape(BlockState state) {
+        return net.minecraft.world.level.block.RenderShape.ENTITYBLOCK_ANIMATED;
+    }
+
     @Override
     public int structureWidth() {
         return 1;

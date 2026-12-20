@@ -29,15 +29,18 @@ public class PompeRenderer implements BlockEntityRenderer<PompeBlockEntity> {
         pose.pushPose();
         RenderUtil.faceFront(pose, facing);
         boolean blink = pump.getLevel() == null || pump.getLevel().getGameTime() / 10 % 2 == 0;
+        int color = pump.getStationColor() == 0 ? PumpArt.DEFAULT_COLOR : pump.getStationColor();
+        PoseCanvas canvas = new PoseCanvas(pose, buffers, font, light);
+        PumpArt.body(canvas, color);
         PumpArt.draw(new PoseCanvas(pose, buffers, font, light), 0.252F, new PumpArt.State(pump.getStationName(),
                 MoneyFormat.format(pump.getDispAmount()), String.format(Locale.FRANCE, "%.2f", pump.getDispUnits()),
-                pump.getDispUnit(), pump.isDispensing(), blink, pump.getDispProduct(),
+                pump.getDispUnit(), pump.isDispensing(), blink, pump.getDispProduct(), color,
                 pump.getDisplay().stream().map(d -> new TotemArt.Row(PriceBoardRenderer.ledPrice(d.price()), d.name())).toList()));
         pose.popPose();
     }
 
     @Override
     public int getViewDistance() {
-        return 48;
+        return 96;
     }
 }

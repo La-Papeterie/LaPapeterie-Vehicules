@@ -115,12 +115,21 @@ public class PompeBlockEntity extends OwnedBlockEntity {
         setChanged();
     }
 
+    /** Couleur choisie au totem de la station (ARGB), 0 sans totem. */
+    private int stationColor;
+
+    public int getStationColor() {
+        return stationColor;
+    }
+
     /** Met à jour les prix affichés (appelé après un changement au totem ou à la pompe). */
     public void refreshDisplay() {
         PriceBoardBlockEntity totem = totem();
         List<StationPrices.Display> list = (totem != null ? totem.prices() : ownPrices).displayList();
         String name = totem != null ? totem.getStationName() : "";
-        if (!list.equals(display) || !name.equals(stationName)) {
+        int color = totem != null ? totem.getAccentColor() : 0;
+        if (!list.equals(display) || !name.equals(stationName) || color != stationColor) {
+            stationColor = color;
             display = list;
             stationName = name;
             sync();
@@ -162,7 +171,7 @@ public class PompeBlockEntity extends OwnedBlockEntity {
         pump.ticks++;
         if (pump.refreshDisplay) {
             pump.refreshDisplay = false;
-            pump.display = pump.prices().displayList();
+            pump.refreshDisplay();
         }
         if (pump.session != null) {
             PumpService.tickSession(pump, pump.session);
@@ -262,6 +271,7 @@ public class PompeBlockEntity extends OwnedBlockEntity {
         }
         tag.putLong("ChiffreAffaires", turnover);
         tag.put("Affichage", StationPrices.saveDisplay(display));
+        tag.putInt("Couleur", stationColor);
         tag.putString("NomStation", stationName);
         tag.putBoolean("EnCours", dispActive);
         tag.putString("Produit", dispProduct);
@@ -279,6 +289,7 @@ public class PompeBlockEntity extends OwnedBlockEntity {
         turnover = tag.getLong("ChiffreAffaires");
         display = StationPrices.loadDisplay(tag, "Affichage");
         stationName = tag.getString("NomStation");
+        stationColor = tag.getInt("Couleur");
         dispActive = tag.getBoolean("EnCours");
         dispProduct = tag.getString("Produit");
         dispUnit = tag.contains("Unite") ? tag.getString("Unite") : "L";
