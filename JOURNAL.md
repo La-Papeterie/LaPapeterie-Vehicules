@@ -2,6 +2,13 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 20/12/2026 - 1.6.0 - Yahiito
+
+- Totem et façade de pompe redessinés en détail (TotemArt, PumpArt, Canvas) ; corrige la 5e ligne de prix de la pompe cachée par les pistolets.
+- radar_fixe et borne_prefecture : noOcclusion + rendu cutout, pour les modèles 3D du pack (hitbox inchangée).
+- Non testé en jeu : rendu vérifié hors jeu seulement (aperçu 2D), ni Forge ni Fabric lancés.
+- Packs : la façade de la pompe doit rester à z=4px (face nord), sinon écran et pistolets flottent.
+
 ## Reprise du journal (historique récent tiré de git)
 
 - 15/12/2026 - Yahiito : Vehicules 1.5.4 : textures 64x64 seulement, les autres définitions passent par les packs La Papeterie

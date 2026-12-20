@@ -20,9 +20,9 @@ public final class ModBlocks {
     public static final RegistryObject<Block> POMPE = BLOCKS.register("pompe_a_essence",
             () -> new PompeBlock(metal(MapColor.COLOR_RED).lightLevel(s -> 6).noOcclusion()));
     public static final RegistryObject<Block> RADAR = BLOCKS.register("radar_fixe",
-            () -> new RadarBlock(metal(MapColor.COLOR_GRAY)));
+            () -> new RadarBlock(metal(MapColor.COLOR_GRAY).noOcclusion()));
     public static final RegistryObject<Block> PREFECTURE = BLOCKS.register("borne_prefecture",
-            () -> new PrefectureBlock(metal(MapColor.SNOW).lightLevel(s -> 4)));
+            () -> new PrefectureBlock(metal(MapColor.SNOW).lightLevel(s -> 4).noOcclusion()));
     public static final RegistryObject<Block> TOTEM = BLOCKS.register("totem_prix",
             () -> new PriceBoardBlock(metal(MapColor.COLOR_ORANGE).noOcclusion()));
     /** Partie invisible des structures multi-blocs (pompe, totem). */

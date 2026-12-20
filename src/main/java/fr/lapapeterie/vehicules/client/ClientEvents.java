@@ -29,6 +29,12 @@ public final class ClientEvents {
         }
 
         @SubscribeEvent
+        public static void setup(net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent event) {
+            net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(fr.lapapeterie.vehicules.registry.ModBlocks.RADAR.get(), net.minecraft.client.renderer.RenderType.cutout());
+            net.minecraft.client.renderer.ItemBlockRenderTypes.setRenderLayer(fr.lapapeterie.vehicules.registry.ModBlocks.PREFECTURE.get(), net.minecraft.client.renderer.RenderType.cutout());
+        }
+
+        @SubscribeEvent
         public static void registerKeys(RegisterKeyMappingsEvent event) {
             for (var key : SpeedHud.KEYS) event.register(key);
         }

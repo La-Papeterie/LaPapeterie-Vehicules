@@ -19,6 +19,8 @@ public final class ClientEvents implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ModNetwork.registerClient();
+        net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap.INSTANCE.putBlocks(net.minecraft.client.renderer.RenderType.cutout(),
+                fr.lapapeterie.vehicules.registry.ModBlocks.RADAR.get(), fr.lapapeterie.vehicules.registry.ModBlocks.PREFECTURE.get());
         BlockEntityRenderers.register(ModBlockEntities.POMPE.get(), PompeRenderer::new);
         BlockEntityRenderers.register(ModBlockEntities.TOTEM.get(), PriceBoardRenderer::new);
 
