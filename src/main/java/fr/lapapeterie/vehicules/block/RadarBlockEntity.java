@@ -7,7 +7,6 @@ import fr.lapapeterie.vehicules.registry.ModBlockEntities;
 import fr.lapapeterie.vehicules.service.RadarService;
 import minecrafttransportsimulator.entities.instances.EntityVehicleF_Physics;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
@@ -72,10 +71,10 @@ public class RadarBlockEntity extends OwnedBlockEntity {
 
         int currentLimit = getLimit();
         Vec3 center = Vec3.atCenterOf(worldPosition);
-        Direction facing = getBlockState().getValue(FacingEntityBlock.FACING);
+        Vec3 front = RadarBlock.front(getBlockState());
         for (EntityVehicleF_Physics vehicle : MtsBridge.vehiclesNear(level, center, getRange())) {
             UUID id = MtsBridge.id(vehicle);
-            if (lastFlash.containsKey(id) || !inFront(center, facing, MtsBridge.position(vehicle))) {
+            if (lastFlash.containsKey(id) || !inFront(center, front, MtsBridge.position(vehicle))) {
                 continue;
             }
             double measured = MtsBridge.speedKmh(vehicle);
@@ -84,7 +83,7 @@ public class RadarBlockEntity extends OwnedBlockEntity {
                 lastFlash.put(id, now);
                 flashCount++;
                 setChanged();
-                RadarService.flash(level, worldPosition, facing, vehicle,
+                RadarService.flash(level, worldPosition, front, vehicle,
                         (int) Math.round(measured), retained, currentLimit);
             }
         }
@@ -94,14 +93,14 @@ public class RadarBlockEntity extends OwnedBlockEntity {
     private static final double BEAM_COS = Math.cos(Math.toRadians(60));
 
     /** Vrai si le véhicule est devant la face avant du radar, dans son faisceau (pas derrière ni sur le côté). */
-    static boolean inFront(Vec3 radar, Direction facing, Vec3 vehicle) {
+    static boolean inFront(Vec3 radar, Vec3 front, Vec3 vehicle) {
         double dx = vehicle.x - radar.x;
         double dz = vehicle.z - radar.z;
         double distance = Math.sqrt(dx * dx + dz * dz);
         if (distance < 0.5) {
             return false;
         }
-        double dot = (dx * facing.getStepX() + dz * facing.getStepZ()) / distance;
+        double dot = (dx * front.x + dz * front.z) / distance;
         return dot >= BEAM_COS;
     }
 

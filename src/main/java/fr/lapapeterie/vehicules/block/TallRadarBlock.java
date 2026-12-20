@@ -1,7 +1,6 @@
 package fr.lapapeterie.vehicules.block;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -47,8 +46,8 @@ public class TallRadarBlock extends RadarBlock implements Multiblock.Master {
     @Nullable
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
-        Direction facing = context.getHorizontalDirection().getOpposite();
-        return Multiblock.canPlace(context, facing, 1, 2) ? defaultBlockState().setValue(FACING, facing) : null;
+        BlockState state = super.getStateForPlacement(context);
+        return Multiblock.canPlace(context, state.getValue(FACING), 1, 2) ? state : null;
     }
 
     @Override

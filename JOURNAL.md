@@ -2,6 +2,13 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 20/12/2026 - 1.9.0 - Yahiito
+
+- Les quatre radars s'orientent au pas de 22,5° (propriété angle ; les radars déjà posés gardent leur orientation).
+- Faisceau, photo et écran pédagogique suivent le même angle ; la zone de collision ne tourne que par quarts de tour.
+- Packs : modèles tournés *_a1, _a2, _a3 à côté du modèle de base.
+- Non testé en jeu.
+
 ## 20/12/2026 - 1.8.0 - Yahiito
 
 - Nouveaux blocs : radar_tourelle, radar_double (2 blocs de haut, même fonctionnement que radar_fixe) et radar_pedagogique (affiche la vitesse, pas d'amende).

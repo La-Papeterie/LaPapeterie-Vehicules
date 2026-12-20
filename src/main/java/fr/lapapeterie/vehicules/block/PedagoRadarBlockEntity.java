@@ -5,7 +5,6 @@ import fr.lapapeterie.vehicules.mts.MtsBridge;
 import fr.lapapeterie.vehicules.registry.ModBlockEntities;
 import minecrafttransportsimulator.entities.instances.EntityVehicleF_Physics;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
@@ -51,9 +50,9 @@ public class PedagoRadarBlockEntity extends OwnedBlockEntity {
         int measured = 0;
         try {
             Vec3 center = Vec3.atCenterOf(pos);
-            Direction facing = state.getValue(FacingEntityBlock.FACING);
+            Vec3 front = RadarBlock.front(state);
             for (EntityVehicleF_Physics vehicle : MtsBridge.vehiclesNear(serverLevel, center, RANGE)) {
-                if (RadarBlockEntity.inFront(center, facing, MtsBridge.position(vehicle))) {
+                if (RadarBlockEntity.inFront(center, front, MtsBridge.position(vehicle))) {
                     int kmh = (int) Math.round(MtsBridge.speedKmh(vehicle));
                     if (kmh >= 3) {
                         measured = Math.min(199, kmh);

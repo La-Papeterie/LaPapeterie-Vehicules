@@ -15,7 +15,6 @@ import fr.lapapeterie.vehicules.registration.RegistrationData;
 import minecrafttransportsimulator.entities.instances.EntityVehicleF_Physics;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
@@ -60,7 +59,7 @@ public final class RadarService {
         return new long[]{MoneyFormat.toCents(VehiclesConfig.FINE_SMALL_LOW_LIMIT.get()), medium};
     }
 
-    public static void flash(ServerLevel level, BlockPos radarPos, Direction facing, EntityVehicleF_Physics vehicle,
+    public static void flash(ServerLevel level, BlockPos radarPos, Vec3 front, EntityVehicleF_Physics vehicle,
                              int measured, int retained, int limit) {
         RegistrationData.Registration registration = RegistrationData.get(level.getServer()).byVehicle(MtsBridge.id(vehicle));
         UUID driver = MtsBridge.driver(vehicle);
@@ -86,7 +85,7 @@ public final class RadarService {
         level.playSound(null, radarPos, SoundEvents.UI_CARTOGRAPHY_TABLE_TAKE_RESULT, SoundSource.BLOCKS, 1.0F, 1.6F);
 
         String plate = registration != null ? registration.plate : "SANS PLAQUE";
-        requestPhoto(level, radarPos, facing, vehicle, fine, driverPlayer, plate);
+        requestPhoto(level, radarPos, front, vehicle, fine, driverPlayer, plate);
 
         if (registration != null) {
             FineService.address(level.getServer(), fine, registration.owner, registration.ownerName);
@@ -109,7 +108,7 @@ public final class RadarService {
     }
 
     /** Choisit le joueur dont le client prendra la photo (le conducteur, sinon le joueur le plus proche). */
-    private static void requestPhoto(ServerLevel level, BlockPos radarPos, Direction facing, EntityVehicleF_Physics vehicle,
+    private static void requestPhoto(ServerLevel level, BlockPos radarPos, Vec3 front, EntityVehicleF_Physics vehicle,
                                      Fine fine, @Nullable ServerPlayer driver, String plate) {
         Vec3 radarCenter = Vec3.atCenterOf(radarPos);
         ServerPlayer photographer = null;
@@ -128,8 +127,8 @@ public final class RadarService {
         if (photographer == null) {
             return;
         }
-        Vec3 eye = new Vec3(radarPos.getX() + 0.5 + facing.getStepX() * 0.6, radarPos.getY() + 0.75,
-                radarPos.getZ() + 0.5 + facing.getStepZ() * 0.6);
+        Vec3 eye = new Vec3(radarPos.getX() + 0.5 + front.x * 0.6, radarPos.getY() + 0.75,
+                radarPos.getZ() + 0.5 + front.z * 0.6);
         Vec3 target = MtsBridge.position(vehicle).add(0, 0.8, 0);
         PhotoStore.expect(fine.id, photographer.getUUID());
         ModNetwork.sendTo(photographer, new FinePackets.TakePhoto(fine.id, eye, target, MtsBridge.id(vehicle),

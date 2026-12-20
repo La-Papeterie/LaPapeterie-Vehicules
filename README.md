@@ -31,6 +31,7 @@
 - **Totem de prix** plein et **personnalisable** : 2 × 5 blocs à la pose, de **1 à 4 blocs de large** et **2 à 12 de haut** (par exemple 2 × 8), enseigne au nom de la station, une ligne lumineuse par carburant façon « 1.820 », **prix sur une face ou sur les deux** et couleur d'accent au choix (orange, bleu, rouge, vert, jaune, violet, gris).
 - **Totem et pompe détaillés** (dessinés par le mod) : socle en pierre, montants en aluminium boulonnés, chapeau de couleur, logo goutte et afficheurs encadrés ; sur la pompe, écran à visière, clavier, lecteur de carte et pistolets avec flexibles.
 - **Pompe à la couleur de la station** (celle choisie au totem) : cinq pistolets étiquetés **B7, E10, E5 (SP98), E85** et prise **électrique**, emplacement pour la **carte bancaire** à droite du prix.
+- Les radars se posent **tournés vers vous au pas de 22,5°** (16 directions).
 - **Trois autres radars** : **tourelle** et **double caisson** (2 blocs de haut, ils verbalisent comme le radar fixe) et **radar pédagogique** « Vous roulez à » (vitesse en vert, en rouge au-dessus de la limite ; clic droit du propriétaire pour changer la limite, sans amende).
 - **Radar fixe** en cabine grise à cadre hachuré sur pied, avec vitres de mesure et de flash.
 - Le **radar fixe** et la **borne de la préfecture** acceptent des modèles 3D de pack de ressources (blocs non occultants, même zone de collision).
