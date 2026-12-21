@@ -116,7 +116,7 @@
 
 Placer les trois jars dans le dossier `mods/` **du serveur et des clients**. Les blocs sont dans l'onglet créatif **« La Papeterie - Véhicules »**.
 
-**Version Fabric** : incluse dans [Quality of Life](https://github.com/La-Papeterie/LaPapeterie-QualityOfLife), à installer à la place du jar séparé `lapapeterie_vehicules-fabric-<version>.jar`. Il faut Fabric Loader 0.15+ et Fabric API 0.92+ pour 1.20.1, avec le portage Fabric d'Immersive Vehicles et *La Papeterie - Économie* (Fabric). Les packs de véhicules s'utilisent tels quels. La configuration est alors dans `config/lapapeterie_vehicules.json` (mêmes réglages que ci-dessous).
+**Version Fabric** : incluse dans [Quality of Life](https://github.com/La-Papeterie/LaPapeterie-QualityOfLife), à installer à la place du jar séparé `lapapeterie_vehicules-fabric-<version>.jar`. Il faut Fabric Loader 0.15+ et Fabric API 0.92+ pour 1.20.1, Trinkets et le portage Fabric d'Immersive Vehicles ; *La Papeterie - Économie* est déjà dans Quality of Life. Les packs de véhicules s'utilisent tels quels. La configuration est alors dans `config/lapapeterie_vehicules.json` (mêmes réglages que ci-dessous).
 
 ## 🎮 Prise en main
 
