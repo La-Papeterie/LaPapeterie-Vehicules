@@ -11,6 +11,8 @@
 
 </div>
 
+> **Sur Fabric, ce mod fait partie de [La Papeterie - Quality of Life](https://github.com/La-Papeterie/LaPapeterie-QualityOfLife)** : installez ce jar-là, et **pas les deux ensemble**. Immersive Vehicles (MTS) reste un jar à part. La version **Forge** reste séparée et se télécharge ici.
+
 ---
 
 ## Sommaire
@@ -114,7 +116,7 @@
 
 Placer les trois jars dans le dossier `mods/` **du serveur et des clients**. Les blocs sont dans l'onglet créatif **« La Papeterie - Véhicules »**.
 
-**Version Fabric** (`lapapeterie_vehicules-fabric-<version>.jar`) : Fabric Loader 0.15+ et Fabric API 0.92+ pour 1.20.1, avec le portage Fabric d'Immersive Vehicles et *La Papeterie - Économie* (Fabric). Les packs de véhicules s'utilisent tels quels. La configuration est alors dans `config/lapapeterie_vehicules.json` (mêmes réglages que ci-dessous).
+**Version Fabric** : incluse dans [Quality of Life](https://github.com/La-Papeterie/LaPapeterie-QualityOfLife), à installer à la place du jar séparé `lapapeterie_vehicules-fabric-<version>.jar`. Il faut Fabric Loader 0.15+ et Fabric API 0.92+ pour 1.20.1, avec le portage Fabric d'Immersive Vehicles et *La Papeterie - Économie* (Fabric). Les packs de véhicules s'utilisent tels quels. La configuration est alors dans `config/lapapeterie_vehicules.json` (mêmes réglages que ci-dessous).
 
 ## 🎮 Prise en main
 

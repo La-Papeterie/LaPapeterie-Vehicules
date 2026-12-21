@@ -2,6 +2,11 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 21/12/2026 - documentation - Yahiito
+
+- Sur Fabric, Véhicules (1.9.0) est livré dans La Papeterie - Quality of Life : ne pas installer les deux jars ensemble. MTS reste à part, la version Forge reste séparée.
+- README mis à jour ; aucun changement de code ni de version.
+
 ## 20/12/2026 - 1.9.0 - Yahiito
 
 - Les quatre radars s'orientent au pas de 22,5° (propriété angle ; les radars déjà posés gardent leur orientation).
